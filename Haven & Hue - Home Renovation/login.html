@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | Haven & Hue</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+
+<body class="auth-body">
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">H</span><span>HAVEN <i>&</i>
+                HUE<small>RENOVATION STUDIO</small></span></a><a class="text-link back-home" href="index.html">← Back to
+            home</a></header>
+    <main class="auth-layout">
+        <div class="auth-image login-image">
+            <div>
+                <p class="eyebrow light">WELCOME BACK</p>
+                <h1>Come on in.<br><em>You’re home.</em></h1>
+            </div>
+        </div>
+        <section class="auth-panel">
+            <div class="auth-form-wrap">
+                <p class="eyebrow">YOUR HAVEN & HUE ACCOUNT</p>
+                <h2>Welcome back</h2>
+                <p class="muted">Log in to continue planning your space.</p>
+                <form id="loginForm" class="form"><label for="loginEmail">Email address</label><input id="loginEmail"
+                        type="email" placeholder="you@example.com" required autocomplete="email"><label
+                        for="loginPassword">Password</label><input id="loginPassword" type="password"
+                        placeholder="Enter your password" required autocomplete="current-password"><button
+                        class="btn form-submit" type="submit">Log in <span>→</span></button>
+                    <p class="form-message" id="loginMessage" role="status"></p>
+                </form>
+                <p class="auth-switch">New to Haven & Hue? <a href="register.html">Create an account</a></p>
+                <p class="demo-note">Demo only: account details are stored in this browser, not on a secure server.</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
